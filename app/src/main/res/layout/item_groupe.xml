@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="68dp"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:padding="12dp"
+    android:background="#FFFFFF">
+
+    <ImageView
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@android:drawable/ic_menu_myplaces"
+        app:tint="#1E3A5F"
+        android:contentDescription="Icône du groupe" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:layout_marginStart="12dp">
+
+        <TextView
+            android:id="@+id/txtNomGroupe"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="DEVAM201"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#1E3A5F" />
+
+        <TextView
+            android:id="@+id/txtEffectif"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="24 stagiaires"
+            android:textSize="14sp"
+            android:textColor="#64748B" />
+
+    </LinearLayout>
+
+</LinearLayout>
+
