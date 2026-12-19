@@ -63,6 +63,7 @@
     </RelativeLayout>
 
     <!-- ===== MESSAGE DE BIENVENUE ===== -->
+
     <TextView
         android:id="@+id/txtBienvenue"
         android:layout_width="wrap_content"
@@ -70,9 +71,7 @@
         android:layout_marginStart="24dp"
         android:layout_marginTop="32dp"
         android:text="Bienvenue, Formateur"
-        android:textColor="#1E3A5F"
-        android:textSize="23sp"
-        android:textStyle="bold"
+        style="@style/TitleStyle"
         app:layout_constraintTop_toBottomOf="@id/layoutHeader"
         app:layout_constraintStart_toStartOf="parent" />
 
@@ -101,8 +100,8 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent">
 
-        <!-- Groupes -->
-        <LinearLayout
+        <!-- Groupes : MaterialCardView TP07, même identifiant et même contenu. -->
+        <com.google.android.material.card.MaterialCardView
             android:id="@+id/cardGroupes"
             android:layout_width="0dp"
             android:layout_height="145dp"
@@ -111,11 +110,15 @@
             android:layout_columnWeight="1"
             android:layout_gravity="fill_horizontal"
             android:layout_margin="6dp"
-            android:background="#E0E7FF"
-            android:gravity="center"
-            android:orientation="vertical"
-            android:padding="12dp">
-
+            app:cardBackgroundColor="#E0E7FF"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="12dp">
             <ImageView
                 android:layout_width="40dp"
                 android:layout_height="40dp"
@@ -130,7 +133,15 @@
                 android:textColor="#3730A3"
                 android:textSize="14sp"
                 android:textStyle="bold" />
-        </LinearLayout>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="4"
+                    android:textColor="@color/navy"
+                    android:textSize="28sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
 
         <!-- Faire l'appel (avec FrameLayout + badge) -->
         <LinearLayout
